@@ -1,0 +1,42 @@
+# R and RStudio files
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+.Rapp.history
+
+# Local R libraries
+.Rlibs/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Temporary / cache files
+*.log
+*.out
+*.o
+*.tmp
+*.bak
+*.swp
+
+# Environment / config files
+*.env
+
+# Data files (optional – ignore if large/sensitive)
+data/*.csv
+data/*.tsv
+data/*.xlsx
+
+# Figures (ignore all figures/plots)
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.bmp
+*.svg
+*.gif
+*.pdf
+figures/
+plots/
+
